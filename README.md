@@ -137,10 +137,6 @@ Deployment requires the appropriate dependencies and securely configured secrets
 
 Contributions and suggestions are welcome. Fork the repository, create a branch for your changes, and submit a pull request.
 
-## License
-
-A license has not been specified yet. Please add an appropriate license file before distributing the project under an open-source license.
-
 ---
 
 **SnapClass — Making classroom attendance smarter with AI.**
